@@ -112,6 +112,15 @@ function Navbar() {
           </li>
           <li className="menu-item">
             <NavLink 
+              to="/about"  // Add About link
+              className={({ isActive }) => isActive ? 'active' : ''}
+              onClick={closeMobileMenu}
+            >
+              About
+            </NavLink>
+          </li>
+          <li className="menu-item">
+            <NavLink 
               to="/portfolio" 
               className={({ isActive }) => isActive ? 'active' : ''}
               onClick={closeMobileMenu}

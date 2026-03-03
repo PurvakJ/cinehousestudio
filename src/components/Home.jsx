@@ -9,7 +9,7 @@ import './Home.css'; // Make sure to import the CSS
 
 function Home() {
   const [albums, setAlbums] = useState([]);
-  const [testimonials, setTestimonials] = useState([]);
+  // const [testimonials, setTestimonials] = useState([]); // Removed unused variable
   const [loading, setLoading] = useState(true);
   const [currentSlide, setCurrentSlide] = useState(0);
   const sliderRef = useRef(null);
@@ -73,6 +73,28 @@ function Home() {
     }
   ];
 
+  // Three featured images with captions at different positions
+  const featuredImages = [
+    {
+      url: 'https://i.postimg.cc/5N8wGzBp/YZ_34.jpg',
+      alt: 'Bride and groom intimate moment',
+      caption: 'Intimate Moments',
+      position: 'left'
+    },
+    {
+      url: 'https://i.postimg.cc/GmBsRCRZ/YZz_64.jpg',
+      alt: 'Bride with bouquet',
+      caption: 'Bridal Elegance',
+      position: 'center'
+    },
+    {
+      url: 'https://i.postimg.cc/Ssc6hp6q/YZz_18.jpg',
+      alt: 'Wedding reception',
+      caption: 'Celebration & Joy',
+      position: 'right'
+    }
+  ];
+
   // Carousel settings
   const carouselSettings = {
     dots: true,
@@ -112,12 +134,13 @@ function Home() {
   const loadData = async () => {
     try {
       setLoading(true);
-      const [albumsData, testimonialsData] = await Promise.all([
-        apiGet('albums'),
-        apiGet('testimonials')
-      ]);
+      // Only fetch albums data since testimonials is not used
+      const albumsData = await apiGet('albums');
       setAlbums(Array.isArray(albumsData) ? albumsData : []);
-      setTestimonials(Array.isArray(testimonialsData) ? testimonialsData : []);
+      
+      // Optional: Still fetch testimonials if you plan to use them later
+      // const testimonialsData = await apiGet('testimonials');
+      // setTestimonials(Array.isArray(testimonialsData) ? testimonialsData : []);
     } catch (error) {
       console.error('Error loading data:', error);
       toast.error('Failed to load data');
@@ -193,10 +216,36 @@ function Home() {
         </div>
       </section>
 
+      {/* Three Featured Images Section with Varied Caption Positions */}
+      <section className="section accent-bg">
+        <div className="container">
+          <h2 className="section-title">Featured Moments</h2>
+          <div className="featured-grid">
+            {featuredImages.map((image, index) => (
+              <div 
+                key={index} 
+                className={`featured-card featured-${image.position}`}
+              >
+                <div className="featured-image-wrapper">
+                  <img 
+                    src={image.url} 
+                    alt={image.alt}
+                    className="featured-image"
+                  />
+                  <div className={`featured-caption caption-${image.position}`}>
+                    <h3>{image.caption}</h3>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <div className="divider thick" />
 
       {/* About Section with Image Gallery */}
-      <section className="section accent-bg">
+      <section className="section">
         <div className="container">
           <div className="about-grid">
             <div className="about-content">
@@ -225,7 +274,7 @@ function Home() {
 
       {/* Featured Albums */}
       {albums.length > 0 && (
-        <section className="section">
+        <section className="section accent-bg">
           <div className="container">
             <h2 className="section-title">Featured Albums</h2>
             <div className="albums-grid">
@@ -256,62 +305,6 @@ function Home() {
             <div className="text-center">
               <Link to="/portfolio" className="button">
                 View All Albums
-              </Link>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Stats Section */}
-      <section className="section accent-bg">
-        <div className="container">
-          <div className="stats-grid">
-            <div className="stat-item">
-              <div className="stat-number">500+</div>
-              <div className="stat-label">Weddings</div>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">15+</div>
-              <div className="stat-label">Years Experience</div>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">50+</div>
-              <div className="stat-label">Venues</div>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">1000+</div>
-              <div className="stat-label">Happy Couples</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      {testimonials.length > 0 && (
-        <section className="section">
-          <div className="container">
-            <h2 className="section-title">What Our Clients Say</h2>
-            <div className="testimonials-grid">
-              {testimonials.slice(0, 3).map((testimonial, index) => (
-                <div key={index} className="testimonial-card">
-                  <div className="testimonial-rating">
-                    {'★'.repeat(testimonial.rating)}{'☆'.repeat(5 - testimonial.rating)}
-                  </div>
-                  <div className="testimonial-content">
-                    "{testimonial.description}"
-                  </div>
-                  <div className="testimonial-footer">
-                    <div className="testimonial-name">{testimonial.name}</div>
-                    <div className="testimonial-date">
-                      {new Date(testimonial.createdAt).toLocaleDateString()}
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-            <div className="text-center">
-              <Link to="/reviews" className="button outline">
-                Read All Reviews
               </Link>
             </div>
           </div>

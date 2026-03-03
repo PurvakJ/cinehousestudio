@@ -8,23 +8,39 @@ import { FaPlay, FaVideo } from 'react-icons/fa';
 
 // Static video data outside component
 const cinematicVideos = [
-  {
-    id: 'v1',
-    thumbnail: 'https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
-    title: 'Pre wedding shoot in Jaipur/Harshatla & ...',
-    duration: '3:45',
-    videoId: 'hopMHZrO7Mw',
-    videoUrl: 'https://www.youtube.com/watch?v=hopMHZrO7Mw'
-  },
-  {
-    id: 'v2',
-    thumbnail: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
-    title: 'Love Story Film',
-    duration: '4:20',
-    videoId: 'ITwl0cgFu_8',
-    videoUrl: 'https://www.youtube.com/watch?v=ITwl0cgFu_8'
-  }
-];
+    {
+      id: 'v1',
+      thumbnail: 'https://i.postimg.cc/wBCXZBsb/YZz_29.jpg',
+      title: 'Pre wedding shoot in Jaipur/Harshatla & ...',
+      duration: '3:45',
+      videoId: 'hopMHZrO7Mw',
+      videoUrl: 'https://www.youtube.com/watch?v=hopMHZrO7Mw'
+    },
+    {
+      id: 'v2',
+      thumbnail: 'https://i.postimg.cc/RhcXXHs8/YZz_6.jpg',
+      title: 'Love Story Film',
+      duration: '4:20',
+      videoId: 'ITwl0cgFu_8',
+      videoUrl: 'https://www.youtube.com/watch?v=ITwl0cgFu_8'
+    },
+    {
+      id: 'v3',
+      thumbnail: 'https://images.unsplash.com/photo-1507504031003-b417219a0fde?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
+      title: 'Cinematic Wedding Film',
+      duration: '5:10',
+      videoId: 'XRbcD_8VY08',
+      videoUrl: 'https://youtu.be/XRbcD_8VY08'
+    },
+    {
+      id: 'v4',
+      thumbnail: 'https://i.postimg.cc/T1d66gyt/YZ_85.jpg',
+      title: 'New Pre Wedding 2025 | Manpreet & Charanpreet',
+      duration: '4:50',
+      videoId: '8tE5e_Vr3S4',
+      videoUrl: 'https://youtu.be/8tE5e_Vr3S4'
+    }
+  ];
 
 // Cinematic stock images for fallback/example
 const cinematicStockImages = [
@@ -283,7 +299,7 @@ function Cinematic() {
             fontSize: '2.5rem', 
             marginBottom: '40px'
           }}>
-            Featured Films
+            CINEMA
           </h2>
           <div style={{
             display: 'grid',
