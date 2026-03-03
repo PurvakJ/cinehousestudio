@@ -6,17 +6,17 @@ function About() {
   // High-quality images for the about page
   const aboutImages = [
     {
-      url: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
+      url: 'https://i.postimg.cc/tgnRS3PC/YZ_70.jpg',
       alt: 'Ashish capturing a wedding moment',
       caption: 'Behind the lens'
     },
     {
-      url: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80',
+      url: 'https://i.postimg.cc/xjHx0wfv/YZz_14.jpg',
       alt: 'Wedding couple in mountains',
       caption: 'Mountain elopement'
     },
     {
-      url: 'https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
+      url: 'https://i.postimg.cc/T1d66gyt/YZ_85.jpg',
       alt: 'Intimate wedding moment',
       caption: 'Quiet glances'
     }
