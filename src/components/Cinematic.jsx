@@ -7,40 +7,41 @@ import toast from 'react-hot-toast';
 import { FaPlay, FaVideo } from 'react-icons/fa';
 
 // Static video data outside component
+// Static video data outside component
 const cinematicVideos = [
-    {
-      id: 'v1',
-      thumbnail: 'https://i.postimg.cc/wBCXZBsb/YZz_29.jpg',
-      title: 'Pre wedding shoot in Jaipur/Harshatla & ...',
-      duration: '3:45',
-      videoId: 'hopMHZrO7Mw',
-      videoUrl: 'https://www.youtube.com/watch?v=hopMHZrO7Mw'
-    },
-    {
-      id: 'v2',
-      thumbnail: 'https://i.postimg.cc/RhcXXHs8/YZz_6.jpg',
-      title: 'Love Story Film',
-      duration: '4:20',
-      videoId: 'ITwl0cgFu_8',
-      videoUrl: 'https://www.youtube.com/watch?v=ITwl0cgFu_8'
-    },
-    {
-      id: 'v3',
-      thumbnail: 'https://images.unsplash.com/photo-1507504031003-b417219a0fde?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
-      title: 'Cinematic Wedding Film',
-      duration: '5:10',
-      videoId: 'XRbcD_8VY08',
-      videoUrl: 'https://youtu.be/XRbcD_8VY08'
-    },
-    {
-      id: 'v4',
-      thumbnail: 'https://i.postimg.cc/T1d66gyt/YZ_85.jpg',
-      title: 'New Pre Wedding 2025 | Manpreet & Charanpreet',
-      duration: '4:50',
-      videoId: '8tE5e_Vr3S4',
-      videoUrl: 'https://youtu.be/8tE5e_Vr3S4'
-    }
-  ];
+  {
+    id: 'v1',
+    thumbnail: 'https://i.postimg.cc/wBCXZBsb/YZz_29.jpg',
+    title: 'Pre wedding shoot in Jaipur/Harshatla & ...',
+    duration: '3:45',
+    videoId: 'u3aYyM_pdkY',
+    videoUrl: 'https://youtu.be/u3aYyM_pdkY'
+  },
+  {
+    id: 'v2',
+    thumbnail: 'https://i.postimg.cc/RhcXXHs8/YZz_6.jpg',
+    title: 'Love Story Film',
+    duration: '4:20',
+    videoId: '_riYATvZjU8',
+    videoUrl: 'https://youtu.be/_riYATvZjU8'
+  },
+  {
+    id: 'v3',
+    thumbnail: 'https://images.unsplash.com/photo-1507504031003-b417219a0fde?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
+    title: 'Cinematic Wedding Film',
+    duration: '5:10',
+    videoId: 'GXIXwO3cWtc',
+    videoUrl: 'https://youtu.be/GXIXwO3cWtc'
+  },
+  {
+    id: 'v4',
+    thumbnail: 'https://i.postimg.cc/T1d66gyt/YZ_85.jpg',
+    title: 'New Pre Wedding 2025 | Manpreet & Charanpreet',
+    duration: '4:50',
+    videoId: 'x07OMrRuTR0',
+    videoUrl: 'https://youtu.be/x07OMrRuTR0'
+  }
+];
 
 // Cinematic stock images for fallback/example
 const cinematicStockImages = [
